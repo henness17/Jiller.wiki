@@ -23,6 +23,7 @@
 **Precondition:** Python/web browsers closed
 
 **Steps:**
-     1.	Run the “stream.py” file
+     
+1.	Run the “stream.py” file
 Postcondition: After running stream.py, there should be a web browser open with the retrieved data displayed as a list item.
 ________________________________________
