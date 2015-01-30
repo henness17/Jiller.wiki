@@ -20,7 +20,7 @@
 
 **Purpose:** When successful, this test demonstrates that the stream.py file retrieves and displays a single tweet to the user in a simple HTML format page on the web browser.
 
-**Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
+**Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser or Internet Explorer is installed on the computer.
 
 **Steps:**
      
