@@ -1,5 +1,7 @@
 **Product Name:** JLRdata
+
 **Team Members:** Ryan Henness, Lindsey Kramer, and JD Michlanski
+
 **Setup Information**
  1.	Visit the Github repository for the project: https://github.com/henness17/JLRdata
  2.	Click on the button marked "Download zip" located in the bottom right corner of the repository page.
