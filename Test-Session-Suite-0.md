@@ -28,4 +28,4 @@
 
 ![](http://i61.tinypic.com/4fzdyt.png)
 
-Postcondition: The browser displays the tweet data for JLRdata. Affirm that there is one tweet displayed as a list item on the page.
+**Postcondition:** The browser displays the tweet data for JLRdata. Affirm that there is one tweet displayed as a list item on the page.
