@@ -25,8 +25,8 @@
 
 **Steps:**
      
-1.	Run the ~/stream.py file. A web browser page should be displayed within a few seconds displaying a single tweet that was retrieved as a list item.
+1.	Run the ~/stream.py file. A web browser page should be displayed within a few seconds displaying a single tweet that was retrieved as a list item containing the keywords "good morning".
 
 ![](http://i61.tinypic.com/4fzdyt.png)
 
-**Postcondition:** The browser displays the tweet data for JLRdata. Affirm that there is one tweet displayed as a list item on the page.
+**Postcondition:** The browser displays the tweet data for JLRdata. Affirm that there is one tweet displayed as a list item on the page containing the keywords "good morning".
