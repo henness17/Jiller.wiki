@@ -8,7 +8,8 @@
  3.	Unzip the file, 'JLRdata-master.zip' downloaded in the previous step at a location of your choice. In the remainder of this test suite, the chosen location shall be referred to as ~.
  4.	Visit the the following link and download/install Python: https://www.python.org/downloads/
  5.	Visit the Github repository for the project: https://github.com/tweepy/tweepy 
- 6.	Unzip the file, 'tweepy-master.zip' downloaded in the previous step at a location of your choice. In the remainder of this test suite, the chosen location shall be referred to as *.
+ 6.	Unzip the file, 'tweepy-master.zip' downloaded in the previous step at a location of your choice. In the remainder of this test suite, the chosen location shall be referred to as *. 
+ 7.     Double click the */setup file.
 
 ## Tests
 
