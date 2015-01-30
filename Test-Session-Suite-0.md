@@ -9,13 +9,20 @@
  4.	Visit the the following link and download/install Python: https://www.python.org/downloads/
  5.	Visit the Github repository for the project: https://github.com/tweepy/tweepy 
  6.	Unzip the file, 'tweepy-master.zip' downloaded in the previous step at a location of your choice. In the remainder of this test suite, the chosen location shall be referred to as *.
-Tests
-Test Case Number: E-0-00
-Author: Ryan Henness
-Name: Getting/displaying some data
-Purpose: To confirm that our code retrieves and displays data
-Precondition: Python/web browsers closed
-Steps:
+
+## Tests
+
+**Test Case Number:** E-0-00
+
+**Author:** Ryan Henness
+
+**Name:** Getting/displaying some data
+
+**Purpose:** To confirm that our code retrieves and displays data
+
+**Precondition:** Python/web browsers closed
+
+**Steps:**
      1.	Run the “stream.py” file
 Postcondition: After running stream.py, there should be a web browser open with the retrieved data displayed as a list item.
 ________________________________________
