@@ -16,14 +16,14 @@
 
 **Author:** Ryan Henness
 
-**Name:** Getting/displaying some data
+**Name:** "Getting/Displaying Some Data"
 
-**Purpose:** To confirm that our code retrieves and displays data
+**Purpose:** When successful, this test demonstrates that the stream.py file retrieves and displays a single tweet to the user in a simple HTML format page on the web browser.
 
-**Precondition:** Python/web browsers closed
+**Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser is installed on the computer.
 
 **Steps:**
      
-1.	Run the “stream.py” file
-Postcondition: After running stream.py, there should be a web browser open with the retrieved data displayed as a list item.
-________________________________________
+1.	Run the ~/stream.py file. A web browser page should be displayed within a few seconds displaying a single tweet that was retrieved as a list item.
+
+Postcondition: The browser displays the tweet data for JLRdata. Affirm that there is one tweet displayed as a list item on the page.
