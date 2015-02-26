@@ -22,4 +22,6 @@
 1. Visit the following link: http://henness17.github.io/JLRdata.
 2. Press the "Let's Go" button to be redirected to the map page. 
 
+![](http://i61.tinypic.com/1se8eb.png)
+
 **Postcondition:** The browser displays website for JLRdata. Affirm that the website allows you to navigate from the landing page to the map page.
