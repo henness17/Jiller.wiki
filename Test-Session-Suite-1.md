@@ -13,7 +13,7 @@
 
 **Name:** "Displaying the basic webpage"
 
-**Purpose:** When successful, this test displays the team's website layout. The user is first brought to a landing page with the option to press a button to be redirected to the map page. 
+**Purpose:** When successful, this test displays the team's website layout. The user is first brought to a landing page with the option to press a button that will redirect the user to the map page. 
 
 **Precondition:** The computer is turned on and has an active connection to a network. The Google Chrome Browser or Internet Explorer is installed on the computer.
 
