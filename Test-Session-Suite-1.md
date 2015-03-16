@@ -26,4 +26,4 @@
 
 ![](http://i60.tinypic.com/2lj2d51.png)
 
-**Postcondition:** The browser displays website for JLRdata. Affirm that the website allows you to navigate from the landing page to the map page. As a reminder, the map page does not have full functionality (the search feature will not work), confirm that the layout is displayed properly.
+**Postcondition:** The browser displays website for JLRdata. Affirm that the website allows you to navigate from the landing page to the map page. As a reminder, the map page does not have full functionality (the keyword search feature will not work), confirm that the layout is displayed properly.
