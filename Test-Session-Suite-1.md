@@ -20,10 +20,10 @@
 **Steps:**
 
 1. Visit the following link with Google Chrome or Internet Explorer: http://henness17.github.io/JLRdata.
-2. Press the "Let's Go" button to be redirected to the map page. 
+2. Press the "Let's Go" button to be redirected to the map page. The user should see a popup that displays a single tweet. (Please note: the user may need to refresh the page if the pop up is not immediately visible). 
 
-![](http://i61.tinypic.com/1se8eb.png)
+![](http://i62.tinypic.com/1zbz3u9.png)
 
-![](http://i57.tinypic.com/t7mq9x.png)
+![](http://i60.tinypic.com/2lj2d51.png)
 
 **Postcondition:** The browser displays website for JLRdata. Affirm that the website allows you to navigate from the landing page to the map page. As a reminder, the map page does not have functionality, confirm that the layout is displayed properly.
