@@ -11,7 +11,7 @@
 
 **Author:** Ryan Henness
 
-**Name:** "Displaying the basic webpage"
+**Name:** "Searching a keyword"
 
 **Purpose:** When successful, this test displays the team's website layout. The user is first brought to a landing page with the option to press a button that will redirect the user to the map page. 
 
