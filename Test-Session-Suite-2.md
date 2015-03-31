@@ -23,4 +23,4 @@
 2. Press the "Let's Go" button to be redirected to the map page. The user should see a popup that displays a single tweet.
 3. Navigate to the search bar at the top left, and search they keyword "today".
 
-**Postcondition:** The browser displays website for JLRdata. Affirm that the map displays a tweet that is related to the keyword.
+**Postcondition:** The browser displays website for Jiller. Affirm that the map displays a tweet that is related to the keyword.
