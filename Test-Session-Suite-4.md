@@ -21,7 +21,7 @@
 
 1. Visit the following link with Google Chrome or Internet Explorer: http://henness17.github.io/JLRdata.
 2. Press the "Let's Go" button to be redirected to the map page. 
-3. Navigate to the search bar at the top left, and search any keyword, and press enter/search. 
+3. Navigate to the search bar at the top left, and search any keyword, and press search. 
 
 **Postcondition:** The browser displays website for Jiller. Affirm that the map displays a tweet that is related to the keyword and that it is being displayed in the correct location on the map.
 
@@ -40,7 +40,7 @@
 
 1. Visit the following link with Google Chrome or Internet Explorer: http://henness17.github.io/JLRdata.
 2. Press the "Let's Go" button to be redirected to the map page. 
-3. Navigate to the search bar at the top left, and search any keyword, and press enter/search. 
+3. Navigate to the search bar at the top left, and search any keyword, and press search. 
 4. Wait six seconds after the original tweet has popped up, the tweet should then disappear. The map will either be blank or show the next tweet.
 
 **Postcondition:** Affirm that the map page is searching for new tweets every six seconds, either finding one or showing a blank map indicating it is searching for a valid addressed tweet.
